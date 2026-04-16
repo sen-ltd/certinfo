@@ -135,3 +135,10 @@ squeezes the binary down to ~1.1 MB.
 ## License
 
 MIT. See [LICENSE](./LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/certinfo/
+- 📝 dev.to: https://dev.to/sendotltd/a-tls-certificate-cli-in-rust-no-openssl-no-ceremony-just-a-fail-the-build-exit-code-1n7h
+<!-- /sen-publish:links -->
